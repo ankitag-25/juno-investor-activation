@@ -1,5 +1,7 @@
 # Turning Juno's cash-only users into regular crypto investors
 
+**[View the slide deck →](https://ankitag-25.github.io/juno-investor-activation/deck/)**
+
 *This was a suggested work in progress during my time at Juno.*
 
 ---
