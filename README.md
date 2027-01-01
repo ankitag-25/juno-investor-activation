@@ -128,12 +128,6 @@ The screen shows what they put in and what it's worth now, **even if it's down**
 
 **Why does the plan end by itself?** If it ran forever, people who forgot about it would look like "regular investors". Ending it means staying is a real choice.
 
-### How this differs from the Nifty 50 index fund approach
-
-In India, a beginner can start with an index fund, a single product that spreads money across many companies. A Nifty 50 fund spreads it across 50.
-
-Crypto has no equally safe starter. Bitcoin is a single coin. So we don't call the first buy "safe". **We make it small and clear instead.**
-
 ---
 
 ## 6. Success metrics
