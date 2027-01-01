@@ -1,8 +1,10 @@
 # Turning Juno's cash-only users into regular crypto investors
 
-**[View the slide deck →](https://ankitag-25.github.io/juno-investor-activation/deck/)**
+**[View the slide deck →](https://ankitag-25.github.io/juno-investor-activation/deck/)** · **[Try the prototype →](https://juno-investor-activation.vercel.app/)**
 
-*This was a suggested work in progress during my time at Juno.*
+*This was a suggested work in progress during my time at Juno. I was a risk analyst moving into product management, and I worked on it with senior colleagues.*
+
+*It never finished, because Juno turned off crypto. There were no launch dates, final metrics or results, and I had limited access to data. So the numbers here are my own estimates, and the metrics and roadmap show how I would plan it.*
 
 ---
 
@@ -194,7 +196,7 @@ The feature goes live for all 15,000 cash-only users (close assumption). We meas
 
 ## 8. Historical note
 
-On 3 January 2023, Juno turned off crypto buying and asked users to move their crypto out. Testing was midway when this happened, so there are no final results to share.
+On 3 January 2023, Juno turned off crypto buying and asked users to move their crypto out. This project was still in progress at that point. It never finished, so there are no launch dates or results to share.
 
 ---
 
