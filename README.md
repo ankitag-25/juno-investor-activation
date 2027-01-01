@@ -9,7 +9,7 @@
 - **Problem:** Some people keep cash on Juno but have never bought crypto (digital money such as Bitcoin). They're curious, but the app never shows them how to begin.
 - **Solution:** "First $10". One small card, a choice of Bitcoin or Ethereum, a $10 first buy, a 3-month plan, then a clear choice: continue, raise, explore or stop.
 - **AI:** It was not an option back then, so the solution uses simple, fixed screens. [What I'd do differently with today's AI](#9-what-i-would-do-differently-with-todays-ai) is at the end.
-- **Main goal:** Regular investors, not one-time buyers. Target (assumed): regular investors go from 1 in 100 to 3 in 100.
+- **Main goal:** Regular investors, not one-time buyers. Target (close assumption): regular investors go from 1 in 100 to 3 in 100.
 - **Honest note on money:** This proves the habit. Real revenue comes later, and only if people raise their amounts.
 
 ---
@@ -33,7 +33,7 @@ Juno is a US app where people keep cash and buy crypto in one place.
 - People who already buy crypto. They don't need a first step.
 - People who say they aren't interested. We ask once and respect the answer.
 
-**How many are there?** We assume **20% of customers, about 15,000 people (assumed)**.
+**How many are there?** We assume **20% of customers, about 15,000 people (close assumption)**.
 
 ---
 
@@ -142,7 +142,7 @@ Crypto has no equally safe starter. Bitcoin is a single coin. So we don't call t
 
 "Regular" means at least one buy in each of three 30-day periods, counted from the person's own first buy.
 
-| Out of 100 cash-only users | Today (assumed) | Target (assumed) |
+| Out of 100 cash-only users | Today (close assumption) | Target (close assumption) |
 |---|---|---|
 | Make a first buy (within 30 days of launch) | 3 | 6 |
 | Become regular investors | 1 | 3 |
@@ -152,9 +152,9 @@ Crypto has no equally safe starter. Bitcoin is a single coin. So we don't call t
 
 ### How we compare
 
-The feature goes live for all 15,000 cash-only users (assumed). We measure the "today" numbers in month 1, before launch, and compare them with the numbers after launch.
+The feature goes live for all 15,000 cash-only users (close assumption). We measure the "today" numbers in month 1, before launch, and compare them with the numbers after launch.
 
-| If targets are met (assumed) | Today (assumed) | After launch (assumed) |
+| If targets are met (close assumption) | Today (close assumption) | After launch (close assumption) |
 |---|---|---|
 | First buyers | 450 | 900 |
 | Regular investors | 150 | 450 |
