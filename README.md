@@ -2,9 +2,7 @@
 
 **[View the slide deck →](https://ankitag-25.github.io/juno-investor-activation/deck/)** · **[Try the prototype →](https://juno-investor-activation.vercel.app/)**
 
-*This was a suggested work in progress during my time at Juno. I was a risk analyst moving into product management, and I worked on it with senior colleagues.*
-
-*It never finished, because Juno turned off crypto. There were no launch dates, final metrics or results, and I had limited access to data. So the numbers here are my own estimates, and the metrics and roadmap show how I would plan it.*
+*This was a suggested work in progress during my time at Juno.*
 
 ---
 
