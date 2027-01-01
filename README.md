@@ -146,7 +146,7 @@ The screen shows what they put in and what it's worth now, **even if it's down**
 
 ### How we compare
 
-The feature goes live for all 15,000 cash-only users (close assumption). We measure the "today" numbers in month 1, before launch, and compare them with the numbers after launch.
+The feature goes live for all 15,000 cash-only users. We measure the "today" numbers in month 1, before launch, and compare them with the numbers after launch.
 
 | If targets are met (close assumption) | Today (close assumption) | After launch (close assumption) |
 |---|---|---|
