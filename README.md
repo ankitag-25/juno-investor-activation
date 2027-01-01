@@ -1,7 +1,5 @@
 # Turning Juno's cash-only users into regular crypto investors
 
-**Product case study** · Author: Ankita
-
 *This was a suggested work in progress during my time at Juno.*
 
 ---
