@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" role="img" aria-label="Six-month roadmap. Month 1 learn, month 2 build and go live for all users at the end of the month, month 3 first buys, month 4 habit, month 5 the choice, month 6 decide, with the decision at the end of the month.">
+<rect width="1000" height="420" rx="14" fill="#0e0e15"/><g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" fill="#eeedf4">
+<rect x="340" y="48" width="105" height="348" fill="#181822"/>
+<text x="392" y="72" font-size="15" font-weight="600" text-anchor="middle">Month 1</text>
+<text x="497" y="72" font-size="15" font-weight="600" text-anchor="middle">Month 2</text>
+<rect x="550" y="48" width="105" height="348" fill="#181822"/>
+<text x="602" y="72" font-size="15" font-weight="600" text-anchor="middle">Month 3</text>
+<text x="707" y="72" font-size="15" font-weight="600" text-anchor="middle">Month 4</text>
+<rect x="760" y="48" width="105" height="348" fill="#181822"/>
+<text x="812" y="72" font-size="15" font-weight="600" text-anchor="middle">Month 5</text>
+<text x="917" y="72" font-size="15" font-weight="600" text-anchor="middle">Month 6</text>
+<text x="24" y="110" font-size="17" font-weight="700">Learn</text><text x="24" y="129" font-size="14" fill="#b4b2c4">Count users, interview 10–15, legal check</text><rect x="343" y="100" width="99" height="26" rx="6" fill="#7f71c0"/>
+<text x="24" y="160" font-size="17" font-weight="700">Build</text><text x="24" y="179" font-size="14" fill="#b4b2c4">Card, coin choice, $10 buy, 3-month plan</text><rect x="448" y="150" width="99" height="26" rx="6" fill="#7f71c0"/>
+<text x="24" y="210" font-size="17" font-weight="700">First buys</text><text x="24" y="229" font-size="14" fill="#b4b2c4">30-day window, fix biggest drop-off</text><rect x="553" y="200" width="99" height="26" rx="6" fill="#7f71c0"/>
+<text x="24" y="260" font-size="17" font-weight="700">Habit</text><text x="24" y="279" font-size="14" fill="#b4b2c4">Auto-buys 2 begin, monthly reminders</text><rect x="658" y="250" width="99" height="26" rx="6" fill="#7f71c0"/>
+<text x="24" y="310" font-size="17" font-weight="700">The choice</text><text x="24" y="329" font-size="14" fill="#b4b2c4">Continue, Raise, Explore or Stop</text><rect x="763" y="300" width="99" height="26" rx="6" fill="#7f71c0"/>
+<text x="24" y="360" font-size="17" font-weight="700">Decide</text><text x="24" y="379" font-size="14" fill="#b4b2c4">Compare with before launch, then decide</text><rect x="868" y="350" width="99" height="26" rx="6" fill="#7f71c0"/>
+<g stroke="#83c2bd" stroke-width="2" stroke-dasharray="5 4"><path d="M550 36V396"/><path d="M970 36V396"/></g><g font-size="15" font-weight="700"><text x="550" y="28" text-anchor="middle">Goes live for all users</text><text x="976" y="28" text-anchor="end">Decision</text></g></g></svg>

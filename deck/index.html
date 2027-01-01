@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turning Juno's cash-only users into regular crypto investors</title>
+<style>
+:root{
+  color-scheme:dark;
+  --back:#0b0b10;--slide:#14141c;--box:#0e0e15;--rule:#2a2a39;
+  --white:#eeedf4;--text:#c3c1d1;--dim:#9391a6;
+  --violet:#b5a8e6;--violet-deep:#7466b8;--violet-wash:#1e1a33;
+  --teal:#83c2bd;--teal-wash:#11272a;
+  --serif:Georgia,"Iowan Old Style","Times New Roman",serif;
+  --sans:"Segoe UI",-apple-system,Roboto,Helvetica,Arial,sans-serif;
+  --mono:Consolas,"SF Mono",Menlo,"Roboto Mono",monospace;
+}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;padding:36px 20px 110px;color:var(--text);font:19px/1.5 var(--sans);background:var(--back) radial-gradient(#2a2a3a 1px,transparent 1.5px) 0 0/26px 26px}
+h1,h2,h3,p,ul,ol,figure{margin:0}
+main{max-width:1180px;margin:0 auto;display:grid;gap:34px}
+.slide{position:relative;display:flex;flex-direction:column;min-height:650px;padding:46px 58px 44px;background:var(--slide);border:1px solid var(--rule);border-radius:12px;overflow:hidden}
+.slide:before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--violet-deep),var(--teal))}
+.top{display:flex;justify-content:space-between;margin-bottom:20px;font:14px/1.4 var(--mono);color:var(--dim)}
+.top b{font-weight:400;color:var(--violet);margin-left:auto}
+h1,h2{font-family:var(--serif);font-weight:600;color:var(--white);text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:60px;line-height:1.1;max-width:900px}
+h1 em{font-style:normal;color:var(--violet)}
+h2{font-size:36px;line-height:1.18}
+.lead{margin-top:10px;max-width:760px}
+.main{flex:1;display:flex;flex-direction:column;gap:24px;margin-top:36px}
+.dim{color:var(--dim);font-size:16px}
+strong{color:var(--white)}
+.box{background:var(--box);border:1px solid var(--rule);border-radius:7px;padding:26px 28px}
+.box h3{font:600 17px/1.4 var(--sans);color:var(--violet);margin-bottom:8px}
+.box p+p{margin-top:8px}
+.two,.three,.four,.five{display:grid;gap:22px}
+.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.four{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.five{grid-template-columns:repeat(5,minmax(0,1fr))}
+.num{display:block;font:46px/1.1 var(--serif);color:var(--violet);margin-bottom:10px;font-variant-numeric:lining-nums tabular-nums}
+.key{background:var(--violet-wash);border:1px solid var(--violet-deep);border-radius:7px;padding:20px 26px;font:24px/1.4 var(--serif);color:var(--white)}
+.key.t{background:var(--teal-wash);border-color:#3c6f6d}
+/* title */
+.title{justify-content:center}
+.title .top{position:absolute;left:58px;right:58px;top:46px}
+.title h1{position:relative}
+.title svg{position:absolute;left:0;bottom:0;width:100%;height:60%}
+/* app pictures */
+.pic{height:210px;background:#050507;border:1px solid var(--rule);border-radius:9px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.pic img{display:block;max-width:100%;max-height:100%}
+figcaption b{display:block;margin:12px 0 2px;font-weight:600;color:var(--violet)}
+figcaption{font-size:17px;line-height:1.45}
+/* numbered list */
+.list{list-style:none;padding:0;counter-reset:n}
+.list li{counter-increment:n;display:grid;grid-template-columns:44px 1fr;padding:13px 0;border-top:1px solid var(--rule)}
+.list li:first-child{border:0}
+.list li:before{content:"0" counter(n);font:16px/1.7 var(--mono);color:var(--dim);grid-row:span 2}
+.list strong{font-weight:600}
+.list span{grid-column:2;font-size:17px}
+.dots{padding-left:20px}
+.dots li+li{margin-top:7px}
+.dots li::marker{color:var(--violet)}
+/* phones */
+.phone{display:block;width:100%;max-width:192px;height:auto;margin:0 auto;border:1px solid #3a3a4d;border-radius:12px}
+.five figcaption{text-align:center;font-size:16px}
+/* tables */
+table{width:100%;border-collapse:collapse;font-size:17px;line-height:1.4;font-variant-numeric:tabular-nums}
+th{font-weight:600;font-size:15px;color:var(--dim)}
+th,td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--rule)}
+tr:last-child td{border:0}
+.two td:first-child{width:54%}
+.plan{overflow-x:auto}
+.plan img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:9px}
+/* dock */
+nav{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);display:flex;align-items:center;gap:6px;padding:6px 10px;background:#1b1b26;border:1px solid #3a3a4d;border-radius:30px;font:15px var(--mono);white-space:nowrap}
+nav button{min-height:36px;padding:0 12px;border:0;border-radius:20px;background:none;color:var(--white);font:inherit;cursor:pointer}
+nav button:hover:not(:disabled){background:#2a2a39}
+nav button:disabled{opacity:.4;cursor:not-allowed}
+nav span{min-width:66px;text-align:center}
+nav #pdf{font-family:var(--sans);color:var(--violet)}
+:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+@media screen and (max-width:800px){
+  body{padding:14px 10px 90px;font-size:17px}
+  main{gap:16px}
+  .slide{min-height:0;padding:28px 20px}
+  .title{min-height:70vh}.title .top{left:20px;right:20px;top:28px}
+  h1{font-size:37px}h2{font-size:27px}
+  .two,.three,.four{grid-template-columns:minmax(0,1fr)}
+  .five{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .box,.key{padding:18px}.key{font-size:20px}
+  .pic{height:auto}
+  .plan img{width:760px;max-width:none}
+  .wide thead{display:none}.wide tr{display:block;padding:12px 0;border-bottom:1px solid var(--rule)}.wide tr:last-child{border:0}.wide td{display:block;padding:2px 0;border:0}.wide td:last-child:before{content:"Never: ";color:var(--dim)}
+}
+@page{size:1280px 720px;margin:0}
+@media print{
+  body{padding:0;background:var(--slide)}
+  nav{display:none}
+  main{display:block;max-width:none}
+  .slide{width:1280px;height:720px;min-height:0;border:0;border-radius:0;padding:46px 70px 40px;break-after:page;break-inside:avoid}
+  .title .top{left:70px;right:70px}
+  .slide:last-child{break-after:auto}
+}
+</style>
+</head>
+<body>
+<main>
+
+<section class="slide title">
+  <svg viewBox="0 0 1180 390" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><g fill="none" stroke="#7466b8" stroke-opacity=".38" stroke-width="2"><path d="M0 250H1180" stroke-dasharray="3 9"/><circle cx="560" cy="250" r="62" fill="#1a172a"/><circle cx="780" cy="250" r="62" fill="#1a172a"/><circle cx="1000" cy="250" r="62" fill="#1a172a"/></g><circle cx="560" cy="250" r="9" fill="#83c2bd" fill-opacity=".6"/></svg>
+  <div class="top"><b>01 / 12</b></div>
+  <h1>Turning Juno's <span style="white-space:nowrap">cash-only</span> users into <em>regular crypto investors</em></h1>
+</section>
+
+<section class="slide">
+  <div class="top">The problem<b>02 / 12</b></div>
+  <h2>Many people who don't own crypto don't know how to begin</h2>
+  <p class="lead">Some people keep cash on Juno but have never bought crypto. They're curious, but the app never shows them a first step.</p>
+  <div class="main">
+    <div class="three">
+      <div class="box"><span class="num">46%</span>are not interested</div>
+      <div class="box"><span class="num">43%</span>don't understand it enough</div>
+      <div class="box"><span class="num">22%</span>don't know how to invest in it</div>
+    </div>
+    <p class="dim">Three of the reasons US adults gave for not owning crypto. People could pick more than one. Quinnipiac poll, March 2022.</p>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="top">The app today<b>03 / 12</b></div>
+  <h2>The app lets you buy crypto, but nothing nudges you to start</h2>
+  <div class="main">
+    <div class="three">
+      <figure><div class="pic"><img src="../assets/screens/juno-home.jpg" alt="Juno home screen with balances above cards for other products"></div><figcaption><b>Home</b>Shows balances, then promotes other things.</figcaption></figure>
+      <figure><div class="pic"><img src="../assets/screens/juno-coin-list.jpg" alt="Juno coin list with prices and Buy buttons"></div><figcaption><b>Coin list</b>Prices and Buy buttons. No help on what to buy or how much.</figcaption></figure>
+      <figure><div class="pic"><img src="../assets/screens/juno-payment.jpg" alt="Juno payment step with Card, Cash App and Venmo"></div><figcaption><b>Payment</b>Paying is easy. Deciding is the hard part.</figcaption></figure>
+    </div>
+    <p class="dim">Press and marketing pictures from before the October 2022 fee and bonus changes. Images belong to their owners and are used here only for commentary.</p>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="top">Root causes<b>04 / 12</b></div>
+  <h2>Five things stop a beginner</h2>
+  <div class="main">
+    <ol class="list">
+      <li><strong>No clear first step</strong><span>The home screen doesn't say where to begin.</span></li>
+      <li><strong>The coin list assumes you already know crypto</strong><span>It gives prices, not explanations.</span></li>
+      <li><strong>No suggested small amount</strong><span>A beginner has to guess what's reasonable.</span></li>
+      <li><strong>Risk isn't explained at the moment of buying</strong><span>That's when it matters most.</span></li>
+      <li><strong>Nothing brings people back after one buy</strong><span>Automatic paycheck buys only help people who send their salary to Juno.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="top">The user<b>05 / 12</b></div>
+  <h2>We're designing for about 15,000 cash-only users (close assumption)</h2>
+  <div class="main">
+    <div class="three">
+      <div class="box"><span class="num">75,000+</span>Juno customers, October 2022</div>
+      <div class="box"><span class="num">20%</span>of them are cash-only (close assumption)</div>
+      <div class="box"><span class="num">15,000</span>cash-only users (close assumption)</div>
+    </div>
+    <div class="two">
+      <div class="box"><h3>This is for</h3><p>Someone who keeps cash on Juno, has never bought crypto, and is curious but unsure.</p></div>
+      <div class="box"><h3>This is not for</h3><p>People who already buy crypto, or who say they aren't interested.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="top">Our focus<b>06 / 12</b></div>
+  <h2>We fix the missing first step and leave the 5% alone</h2>
+  <div class="main">
+    <div class="two">
+      <div class="box"><h3>What we solve</h3><p><strong>People don't know how to start.</strong></p><p>The app lets them buy but doesn't guide them.</p></div>
+      <div class="box"><h3>What we leave alone</h3><p><strong>Their cash already earns 5%.</strong></p><p>That's a sensible reason to stay in cash. We don't argue with it.</p></div>
+    </div>
+    <p class="key">That's why the first buy is small. Moving $10 out of cash gives up about 50 cents of bonus a year.</p>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="top">The solution<b>07 / 12</b></div>
+  <h2>First $10 makes the first buy small and clear</h2>
+  <div class="main">
+    <div class="five">
+      <figure><img class="phone" src="../assets/screens/proto_home.png" alt="Home screen with a card: Curious about crypto? Start with $10"><figcaption><b>One card</b>Easy to refuse</figcaption></figure>
+      <figure><img class="phone" src="../assets/screens/proto_pick.png" alt="Pick one to start with: Bitcoin or Ethereum"><figcaption><b>Pick a coin</b>Neither is recommended</figcaption></figure>
+      <figure><img class="phone" src="../assets/screens/proto_buy.png" alt="First buy of $10 with the fee, lost bonus and risk shown"><figcaption><b>Buy $10</b>Fee and risk first</figcaption></figure>
+      <figure><img class="phone" src="../assets/screens/proto_plan.png" alt="Three-month plan with pause and stop buttons"><figcaption><b>3-month plan</b>Only if they say yes</figcaption></figure>
+      <figure><img class="phone" src="../assets/screens/proto_month3.png" alt="Month 3 screen with Continue, Raise, Explore and Stop"><figcaption><b>Real choice</b>Four equal buttons</figcaption></figure>
+    </div>
+    <p class="dim">Concept mockup. Not an official Juno product. Sample prices, October 2022. The month-3 value is an example.</p>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="top">The habit<b>08 / 12</b></div>
+  <h2>The plan ends by itself, so staying is a real choice</h2>
+  <div class="main">
+    <div class="four">
+      <div class="box"><h3>Buy 1</h3>The first $10, made by the user</div>
+      <div class="box"><h3>Buy 2</h3>In 30 days, with a message first</div>
+      <div class="box"><h3>Buy 3</h3>In 60 days, with a message first</div>
+      <div class="key" style="font:18px/1.5 var(--sans);padding:22px 26px"><strong style="display:block;margin-bottom:8px">Plan ends</strong>Continue, Raise, Explore or Stop</div>
+    </div>
+    <ul class="dots">
+      <li>Monthly buys are off unless the user says yes. They can pause or stop anytime.</li>
+      <li>If they say no, they get one reminder a month for two months. Nothing more.</li>
+      <li>The month-3 screen shows what their crypto is worth now, even if it's down.</li>
+      <li>If the plan ran forever, people who forgot about it would look like regular investors.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="top">Success metrics<b>09 / 12</b></div>
+  <h2>Success means regular investors, not one-time buyers</h2>
+  <div class="main">
+    <p class="key t">Regular means at least one buy in each of three 30-day periods.</p>
+    <div class="two">
+      <div class="box"><h3>Out of 100 cash-only users</h3>
+        <table><thead><tr><th></th><th>Today (close assumption)</th><th>Target (close assumption)</th></tr></thead><tbody>
+        <tr><td>First buy within 30 days</td><td>3</td><td>6</td></tr>
+        <tr><td>Become regular investors</td><td>1</td><td><strong>3</strong></td></tr>
+        <tr><td>First buyers who keep going</td><td>1 in 3</td><td>1 in 2</td></tr></tbody></table></div>
+      <div class="box"><h3>Across all 15,000 (close assumption)</h3>
+        <table><thead><tr><th></th><th>Today (close assumption)</th><th>After launch (close assumption)</th></tr></thead><tbody>
+        <tr><td>First buyers</td><td>450</td><td>900</td></tr>
+        <tr><td>Regular investors</td><td>150</td><td><strong>450</strong></td></tr></tbody></table></div>
+    </div>
+    <p><strong>The weak spot:</strong> everyone gets the feature, so a crypto price jump could look like our success. We have to read results next to prices.</p>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="top">Roadmap<b>10 / 12</b></div>
+  <h2>Six months take us from learning to a decision</h2>
+  <div class="main"><div class="plan"><img src="../assets/roadmap-gantt.svg" alt="Roadmap: month 1 learn, month 2 build and go live for all users, month 3 first buys, month 4 habit, month 5 the choice, month 6 decide"></div></div>
+</section>
+
+<section class="slide">
+  <div class="top">With today's AI<b>11 / 12</b></div>
+  <h2>Today's AI would help around the first step, not replace it</h2>
+  <p class="lead">AI wasn't an option back then. These are ideas. None has been built or tested.</p>
+  <div class="main">
+    <div class="box"><table class="wide">
+      <thead><tr><th style="width:29%">Idea</th><th style="width:39%">What it would do</th><th>What it must never do</th></tr></thead><tbody>
+      <tr><td><strong>Team learning</strong> (build first)</td><td>Group interview notes and support messages into themes</td><td>Replace talking to real users</td></tr>
+      <tr><td><strong>Plain-word helper</strong> (build second)</td><td>Explain "Bitcoin" or "fee" on the buy screens</td><td>Answer "Should I buy?"</td></tr>
+      <tr><td><strong>Beginner search</strong></td><td>Take "how do I start?" to the First $10 steps</td><td>Rank coins or call one "best"</td></tr>
+      <tr><td><strong>Lessons and reminders</strong></td><td>Pick the right lesson and a better time</td><td>Push a buy or go past one a month</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="top">What happened<b>12 / 12</b></div>
+  <h2>Juno turned off crypto before we had an answer</h2>
+  <div class="main">
+    <p style="font-size:21px;max-width:900px">On 3 January 2023, Juno turned off crypto buying and asked users to move their crypto out. Testing was midway, so there are no final results.</p>
+    <p class="key">Give curious people one small, clear first step. Then let them choose whether it becomes a habit.</p>
+  </div>
+</section>
+
+</main>
+<nav aria-label="Slides">
+  <button id="prev" aria-label="Previous slide">←</button>
+  <span id="count" aria-live="polite"></span>
+  <button id="next" aria-label="Next slide">→</button>
+  <button id="pdf">Export PDF</button>
+</nav>
+<script>
+const slides=[...document.querySelectorAll('.slide')], $=id=>document.getElementById(id);
+const smooth=matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth';
+let at=0, moving=0;
+function label(){
+  $('count').textContent=`${at+1} / ${slides.length}`;
+  $('prev').disabled=at===0; $('next').disabled=at===slides.length-1;
+}
+function locate(){ /* the slide under the middle of the window */
+  const mid=innerHeight/2, end=document.documentElement.scrollHeight-innerHeight;
+  const gap=s=>{const r=s.getBoundingClientRect();return Math.max(r.top-mid,mid-r.bottom,0)};
+  at=scrollY<=2?0:scrollY>=end-2?slides.length-1:slides.reduce((b,s,i)=>gap(s)<gap(slides[b])?i:b,0);
+  label();
+}
+function go(n){
+  at=Math.min(Math.max(n,0),slides.length-1); label();
+  clearTimeout(moving); moving=setTimeout(()=>{moving=0},900);
+  const s=slides[at], room=innerHeight-s.offsetHeight;
+  scrollTo({top:s.getBoundingClientRect().top+scrollY-Math.max(12,room/2),behavior:smooth});
+}
+$('prev').onclick=()=>go(at-1); $('next').onclick=()=>go(at+1); $('pdf').onclick=()=>print();
+addEventListener('scroll',()=>{if(!moving)locate()},{passive:true});
+addEventListener('keydown',e=>{
+  if(e.altKey||e.ctrlKey||e.metaKey) return;
+  const n={ArrowRight:at+1,ArrowLeft:at-1,Home:0,End:slides.length-1}[e.key];
+  if(n!==undefined){e.preventDefault();go(n)}
+});
+locate();
+</script>
+</body>
+</html>
